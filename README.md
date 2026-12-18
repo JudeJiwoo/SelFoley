@@ -21,7 +21,11 @@ Given a silent video of a basketball game, can a model generate the whistle with
 | SelFoley v2 checkpoint | Planned as the first public checkpoint. Weights are not available yet. |
 | StemFoleyDB-3.3K | Access instructions and split information pending. |
 
-**Which version is in the paper?** The ICLR results use the original SelFoley system trained on StemFoleyDB-3.3K. SelFoley v2 uses a newer training set. Its checkpoint is not the one used to produce the paper's results.
+## SelFoley v2
+
+**SelFoley v2 is the default for the upcoming public release.** We expanded and refined the training data and retrained the Clean Source Isolation Operator (CSIO). The model architecture, training objective, optimizer settings, training schedule, and checkpoint selection rule are unchanged. We use the same frozen ControlFoley generator and the same inference settings as in the paper. The default configuration uses neither SyncAdapt nor CLIP-based temporal post-processing.
+
+The ICLR 2027 results were obtained with the original SelFoley (v1), trained on StemFoleyDB-3.3K. They are not results for v2.
 
 ## How it works
 
