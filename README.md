@@ -18,12 +18,14 @@ Given a silent video of a basketball game, can a model generate the whistle with
 | --- | --- |
 | Audiovisual examples | [Project page](https://sel-foley.github.io/) |
 | Paper | Accepted at ICLR 2027. The arXiv link will be added here. |
-| SelFoley v2 checkpoint | Planned as the first public checkpoint. Weights are not available yet. |
+| SelFoley v2 checkpoint | [Download the CSIO adapter](https://github.com/JudeJiwoo/SelFoley/releases/download/v2.0.0/selfoley-v2-csio.pt) · [Release notes and SHA-256](https://github.com/JudeJiwoo/SelFoley/releases/tag/v2.0.0) |
 | StemFoleyDB-3.3K | Access instructions and split information pending. |
 
 ## SelFoley v2
 
-**SelFoley v2 is the default for the upcoming public release.** We expanded and refined the training data and retrained the Clean Source Isolation Operator (CSIO). The model architecture, training objective, optimizer settings, training schedule, and checkpoint selection rule are unchanged. We use the same frozen ControlFoley generator and the same inference settings as in the paper. The default configuration uses neither SyncAdapt nor CLIP-based temporal post-processing.
+**SelFoley v2 is the default public checkpoint.** We expanded and refined the training data and retrained the Clean Source Isolation Operator (CSIO). The model architecture, training objective, optimizer settings, training schedule, and checkpoint selection rule are unchanged. We use the same frozen ControlFoley generator and the same inference settings as in the paper. The default configuration uses neither SyncAdapt nor CLIP-based temporal post-processing.
+
+The checkpoint contains the CSIO adapter weights and configuration only. It requires the M2D-CLAP text encoder and the frozen ControlFoley generator, which are not bundled with the adapter.
 
 The ICLR 2027 results were obtained with the original SelFoley (v1), trained on StemFoleyDB-3.3K. They are not results for v2.
 
