@@ -8,7 +8,7 @@ HaeJun Yoo, Danni Shen, Gwangwoong Park, Doeun Jeong, Insung Lee, Taeyoung Jeong
 
 Sogang University, Republic of Korea
 
-[Listen to examples](https://sel-foley.github.io/) · [Release status](#release-status) · [Citation](#citation)
+[Paper (arXiv)](https://arxiv.org/abs/2612.28992) · [PDF](https://arxiv.org/pdf/2612.28992) · [Listen to examples](https://sel-foley.github.io/) · [Release status](#release-status) · [Citation](#citation)
 
 Given a silent video of a basketball game, can a model generate the whistle without the crowd or the bouncing ball? SelFoley uses a short text description to select which sound to generate. At inference, it needs only the silent video and the description.
 
@@ -17,7 +17,7 @@ Given a silent video of a basketball game, can a model generate the whistle with
 | Resource | Availability |
 | --- | --- |
 | Audiovisual examples | [Project page](https://sel-foley.github.io/) |
-| Paper | Accepted at ICLR 2027. The arXiv link will be added here. |
+| Paper | Accepted at ICLR 2027 · [arXiv:2612.28992](https://arxiv.org/abs/2612.28992) |
 | SelFoley v2 checkpoint | [Download the CSIO adapter](https://github.com/JudeJiwoo/SelFoley/releases/download/v2.0.0/selfoley-v2-csio.pt) · [Release notes and SHA-256](https://github.com/JudeJiwoo/SelFoley/releases/tag/v2.0.0) |
 | StemFoleyDB-3.3K | Access instructions and split information pending. |
 
@@ -41,7 +41,11 @@ ControlFoley normally takes an audio reference. We found that changing the conte
   author    = {Yoo, HaeJun and Shen, Danni and Park, Gwangwoong and Jeong, Doeun and
                Lee, Insung and Jeong, Taeyoung and Koo, Myoung-Wan and Chang, Du-Seong},
   booktitle = {International Conference on Learning Representations},
-  year      = {2027}
+  year      = {2027},
+  eprint    = {2612.28992},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.SD},
+  url       = {https://arxiv.org/abs/2612.28992}
 }
 ```
 

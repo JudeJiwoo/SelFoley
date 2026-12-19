@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use SelFoley, please cite the ICLR 2027 paper."
+title: SelFoley
+type: software
+repository-code: "https://github.com/JudeJiwoo/SelFoley"
+authors: &authors
+  - family-names: Yoo
+    given-names: HaeJun
+  - family-names: Shen
+    given-names: Danni
+  - family-names: Park
+    given-names: Gwangwoong
+  - family-names: Jeong
+    given-names: Doeun
+  - family-names: Lee
+    given-names: Insung
+  - family-names: Jeong
+    given-names: Taeyoung
+  - family-names: Koo
+    given-names: Myoung-Wan
+  - family-names: Chang
+    given-names: Du-Seong
+preferred-citation:
+  type: conference-paper
+  title: "SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors"
+  authors: *authors
+  collection-title: "International Conference on Learning Representations"
+  year: 2027
+  url: "https://arxiv.org/abs/2612.28992"
