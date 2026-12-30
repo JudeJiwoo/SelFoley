@@ -8,7 +8,7 @@ HaeJun Yoo, Danni Shen, Gwangwoong Park, Doeun Jeong, Insung Lee, Taeyoung Jeong
 
 Sogang University, Republic of Korea
 
-[Paper (arXiv)](https://arxiv.org/abs/2612.28992) · [PDF](https://arxiv.org/pdf/2612.28992) · [Listen to examples](https://sel-foley.github.io/) · [Release status](#release-status) · [Citation](#citation)
+[Paper (arXiv)](https://arxiv.org/abs/2612.28992) · [PDF](https://arxiv.org/pdf/2612.28992) · [Listen to examples](https://sel-foley.github.io/) · [StemFoleyDB-3.3K](#stemfoleydb-33k) · [Citation](#citation)
 
 Given a silent video of a basketball game, can a model generate the whistle without the crowd or the bouncing ball? SelFoley uses a short text description to select which sound to generate. At inference, it needs only the silent video and the description.
 
@@ -19,7 +19,22 @@ Given a silent video of a basketball game, can a model generate the whistle with
 | Audiovisual examples | [Project page](https://sel-foley.github.io/) |
 | Paper | Accepted at ICLR 2027 · [arXiv:2612.28992](https://arxiv.org/abs/2612.28992) |
 | SelFoley v2 checkpoint | [Download the CSIO adapter](https://github.com/JudeJiwoo/SelFoley/releases/download/v2.0.0/selfoley-v2-csio.pt) · [Release notes and SHA-256](https://github.com/JudeJiwoo/SelFoley/releases/tag/v2.0.0) |
-| StemFoleyDB-3.3K | Access instructions and split information pending. |
+| StemFoleyDB-3.3K | [Annotations on Hugging Face](https://huggingface.co/datasets/JudeJiwoo/StemFoleyDB-3.3K) · [Splits and evaluation](#stemfoleydb-33k) |
+
+## StemFoleyDB-3.3K
+
+StemFoleyDB describes **individual sounds in the same video**. For example, a child’s voice and a vacuum cleaner have separate captions and activity intervals. The [v1.1 annotation repository](https://huggingface.co/datasets/JudeJiwoo/StemFoleyDB-3.3K) indexes **5,746 human-selected stems across 3,308 clips**. It includes source IDs, crop offsets and a utility for extracting silent clips from locally obtained videos. It does not distribute the original videos, mixtures or separated WAV files.
+
+**What changed since the paper?** The paper used 3,357 clips and 5,383 stems. Additional review recovered a net 450 stems on retained training clips, expanded 506 single-source clips to multiple sources and revised 291 captions for unchanged recordings. With 69 clips (108 stems) withheld and 20 listening-study clips (21 stems) added, the net increase is **363 stems**.
+
+| Split | Clips | Stems |
+| --- | ---: | ---: |
+| Train | 3,218 | 5,568 |
+| Validation | 20 | 44 |
+| Test · `original50` | 50 | 113 |
+| Test · `listening20` | 20 | 21 |
+
+For comparison with the paper, use `original50` and its per-clip evaluation offsets. Report `listening20` separately. The revised training split is not the paper training snapshot. Dataset versions are independent of the SelFoley v2 checkpoint.
 
 ## SelFoley v2
 
